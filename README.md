@@ -11,6 +11,7 @@ para explorar ou instalar os bots.
 - **Criador de Protótipos:** demonstração navegável e verificação do fluxo principal.
 - **Assistente Executivo:** agenda, compromissos e prioridades do dia.
 - **Arquiteto de Bots:** cria bots e audita os existentes (perfil, instruções, habilidades, memórias, rotinas e delegação), com diagnóstico, instruções reescritas e testes de validação.
+- **Publicador de Bots:** empacota bots seus, em família ou avulsos, num repositório de marketplace de bots para outras pessoas instalarem.
 
 ## Mais bots
 
@@ -23,7 +24,6 @@ para explorar ou instalar os bots.
 - **Planejador de Tarefas:** escopo, dependências e critérios de conclusão.
 - **Escritor de Documentação:** guias baseados no funcionamento real.
 - **Pesquisador:** perguntas respondidas com fontes e limites explícitos.
-- **Publicador de Bots:** empacota bots seus, em família ou avulsos, num repositório de marketplace de bots para outras pessoas instalarem.
 
 Os 11 papéis escolhidos a partir do OpenBot e seus equivalentes estão em
 [PROVENANCE.md](PROVENANCE.md). Os três bots equivalentes já existentes mantiveram

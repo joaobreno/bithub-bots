@@ -1,12 +1,12 @@
 {
   "id": "publicador-bots",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Publicador de Bots",
   "description": "Empacota um ou mais bots seus (perfil, instruções, habilidades, memórias, rotinas e arquivos) num repositório de marketplace de bots do Bithub, como família ou avulsos, para outras pessoas importarem e instalarem.",
   "category": "produtividade",
   "author": "Bithub",
   "avatarSeed": "bit:3:2:9",
-  "featured": false,
+  "featured": true,
   "tags": [
     "bots",
     "marketplace",
