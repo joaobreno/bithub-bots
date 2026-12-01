@@ -6,7 +6,7 @@
     {"source":"debugging-partner","target":"investigador-bugs","featured":false},
     {"source":"application-security-reviewer","target":"revisor-seguranca","featured":false},
     {"source":"qa-tester","target":"testador-qa","featured":true},
-    {"source":"prototype-builder","target":"criador-prototipos","featured":true},
+    {"source":"prototype-builder","target":"criador-prototipos","featured":false},
     {"source":"design-critic","target":"critico-design","featured":false},
     {"source":"chief-of-staff","target":"assistente-executivo","featured":true},
     {"source":"copy-editor","target":"revisor-textos","featured":false},

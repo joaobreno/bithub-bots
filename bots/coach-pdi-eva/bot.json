@@ -1,0 +1,24 @@
+{
+  "id": "coach-pdi-eva",
+  "version": "1.0.0",
+  "name": "Coach de PDI EVA",
+  "description": "Acompanha e alimenta o seu PDI no EVA da FPF: mostra planos, metas e ações com alertas de prazo, monta check-ins com os seus dados e só salva depois da sua aprovação.",
+  "category": "planejamento",
+  "author": "Bithub",
+  "avatarSeed": "bit:4:0:10",
+  "featured": true,
+  "tags": [
+    "pdi",
+    "eva",
+    "desenvolvimento",
+    "check-in",
+    "metas",
+    "fpf",
+    "navegador"
+  ],
+  "skills": [
+    "pdi-no-eva",
+    "procedimentos-do-eva",
+    "telas-do-eva"
+  ]
+}

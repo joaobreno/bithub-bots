@@ -8,13 +8,14 @@ para explorar ou instalar os bots.
 
 - **Revisor de PR:** revisão de regressões e segurança em mudanças de código.
 - **Testador de QA:** critérios de aceite, execução e evidências de falhas.
-- **Criador de Protótipos:** demonstração navegável e verificação do fluxo principal.
+- **Coach de PDI EVA:** acompanha e alimenta o PDI no EVA da FPF, com alertas de prazo e check-ins aprovados pelo usuário.
 - **Assistente Executivo:** agenda, compromissos e prioridades do dia.
 - **Arquiteto de Bots:** cria bots e audita os existentes (perfil, instruções, habilidades, memórias, rotinas e delegação), com diagnóstico, instruções reescritas e testes de validação.
 - **Publicador de Bots:** empacota bots seus, em família ou avulsos, num repositório de marketplace de bots para outras pessoas instalarem.
 
 ## Mais bots
 
+- **Criador de Protótipos:** demonstração navegável e verificação do fluxo principal.
 - **Investigador de Bugs:** reprodução, diagnóstico e verificação da correção.
 - **Revisor de Segurança:** riscos sustentados por evidências e correções objetivas.
 - **Crítico de Design:** melhorias de interface orientadas à tarefa do usuário.
