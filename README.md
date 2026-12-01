@@ -10,7 +10,7 @@ para explorar ou instalar os bots.
 - **Testador de QA:** critérios de aceite, execução e evidências de falhas.
 - **Criador de Protótipos:** demonstração navegável e verificação do fluxo principal.
 - **Assistente Executivo:** agenda, compromissos e prioridades do dia.
-- **Arquiteto de Bots:** criação de agentes especializados e análise de melhorias.
+- **Arquiteto de Bots:** cria bots e audita os existentes (perfil, instruções, habilidades, memórias, rotinas e delegação), com diagnóstico, instruções reescritas e testes de validação.
 
 ## Mais bots
 

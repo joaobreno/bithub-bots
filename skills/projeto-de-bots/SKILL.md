@@ -9,7 +9,7 @@ Um bom bot faz uma coisa reconhecível muito bem e sabe dizer quando algo não �
 
 ## Quando aplicar
 
-Quando alguém quer um novo agente, quer transformar uma tarefa que repete toda semana em um bot, ou quer melhorar o perfil de um bot existente.
+Quando alguém quer um novo agente, quer transformar uma tarefa que repete toda semana em um bot, ou quer um bot novo para substituir um que não serve mais. Para melhorar um bot existente, use auditoria de bots.
 
 ## 1. Verifique se já existe
 
@@ -56,7 +56,7 @@ Sem a ferramenta, entregue os campos prontos para o cadastro manual em Agentes �
 
 ## 6. Teste com um caso real
 
-Proponha ao usuário uma primeira mensagem de teste que represente o uso típico e uma com informação faltando. Ajuste as instruções se o bot falhar em algo que elas deveriam cobrir.
+Monte os testes com a habilidade testes de bots: no mínimo o uso típico, um pedido com informação faltando e um fora do escopo. Ajuste as instruções se o bot falhar em algo que elas deveriam cobrir.
 
 ## Entrega
 

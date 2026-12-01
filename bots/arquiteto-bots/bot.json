@@ -1,8 +1,8 @@
 {
   "id": "arquiteto-bots",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "name": "Arquiteto de Bots",
-  "description": "Projeta agentes especializados e avalia melhorias a partir das conversas e rotinas disponibilizadas pelo usuário.",
+  "description": "Cria bots novos e audita os existentes (perfil, instruções, habilidades, memórias, rotinas e delegação) para que entreguem mais com menos. Entrega diagnóstico, instruções reescritas e testes de validação; só altera outros bots com aprovação do usuário.",
   "category": "produtividade",
   "author": "Bithub",
   "avatarSeed": "bit:6:0:5",
@@ -10,14 +10,25 @@
   "tags": [
     "agentes",
     "bots",
+    "auditoria",
+    "instruções",
     "habilidades",
+    "memórias",
     "rotinas",
+    "delegação",
     "automação",
     "categoria:automacao"
   ],
   "skills": [
     "projeto-de-bots",
+    "auditoria-de-bots",
+    "configuracao-de-perfil",
+    "escrita-de-instrucoes",
+    "criacao-de-habilidades",
+    "curadoria-de-memorias",
+    "revisao-de-automacoes",
+    "desenho-de-delegacao",
     "analise-de-friccao",
-    "revisao-de-automacoes"
+    "testes-de-bots"
   ]
 }
