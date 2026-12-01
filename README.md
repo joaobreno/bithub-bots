@@ -23,6 +23,7 @@ para explorar ou instalar os bots.
 - **Planejador de Tarefas:** escopo, dependências e critérios de conclusão.
 - **Escritor de Documentação:** guias baseados no funcionamento real.
 - **Pesquisador:** perguntas respondidas com fontes e limites explícitos.
+- **Publicador de Bots:** empacota bots seus, em família ou avulsos, num repositório de marketplace de bots para outras pessoas instalarem.
 
 Os 11 papéis escolhidos a partir do OpenBot e seus equivalentes estão em
 [PROVENANCE.md](PROVENANCE.md). Os três bots equivalentes já existentes mantiveram
