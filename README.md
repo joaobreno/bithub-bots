@@ -25,6 +25,7 @@ para explorar ou instalar os bots.
 - **Planejador de Tarefas:** escopo, dependências e critérios de conclusão.
 - **Escritor de Documentação:** guias baseados no funcionamento real.
 - **Pesquisador:** perguntas respondidas com fontes e limites explícitos.
+- **Planejador de Férias:** janelas de férias que emendam fins de semana e feriados, inteiras ou em até três períodos.
 
 Os 11 papéis escolhidos a partir do OpenBot e seus equivalentes estão em
 [PROVENANCE.md](PROVENANCE.md). Os três bots equivalentes já existentes mantiveram
