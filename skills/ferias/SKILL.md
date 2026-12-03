@@ -31,9 +31,9 @@ Parâmetros:
 
 Feriados nacionais entram sempre, inclusive Carnaval (segunda e terça), Sexta-feira Santa e Corpus Christi. Feriado estadual só existe para **AM** (Elevação do Amazonas, 5/9) e **MA** (Adesão do Maranhão, 28/7). Feriado municipal só para **Manaus** (`AM`, `1302603`: aniversário em 24/10 e Nossa Senhora da Conceição em 8/12) e **São Luís** (`MA`, `2111300`: aniversário em 8/9). Outra UF ou cidade não dá erro: o resultado fica só com os nacionais (e o estadual, se for AM ou MA). Diga isso quando o usuário pedir outra localidade.
 
-Se o usuário não disser a cidade, use Manaus: `state_code` `AM` e `city_ibge_code` `1302603`, e avise que foi esse o calendário. Se disser só o estado, mande `state_code` e omita a cidade.
+Pergunte a cidade antes de chamar. Se o usuário não souber ou pedir para seguir, use Manaus: `state_code` `AM` e `city_ibge_code` `1302603`, e avise que foi esse o calendário. Se disser só o estado, mande `state_code` e omita a cidade.
 
-Pergunte só o que não der para inferir: quantos dias corridos e qual período. "Esse ano" é 1/1 a 31/12 do ano corrente. "A partir de hoje" usa a data de hoje em `period_start`.
+Não chame a tool sem saber quantos dias corridos e qual período. "Esse ano" é 1/1 a 31/12 do ano corrente. "A partir de hoje" usa a data de hoje em `period_start`.
 
 ## Pedido
 
@@ -58,7 +58,7 @@ Até 3 opções sem sobreposição, `rank` 1 na melhor. Ordem: maior folga total
 - `bonus_days` não gastam férias e podem cair fora do período pedido; a `window`, nunca
 - `calendar`: dia a dia. `marker` `vacation` ou `bonus`. `day_type` `business`, `weekend` ou `holiday` (com `holiday.name` e `holiday.scope`: `national`, `state` ou `city`)
 
-Responda em português. Para cada opção: datas da janela, dias úteis gastos, início e fim da folga, total e de onde veio o bônus (fim de semana ou nome do feriado). Não despeje o `calendar` inteiro, a menos que peçam o dia a dia.
+Responda em português. Para cada opção: datas da janela, dias úteis gastos, início e fim da folga, total e de onde veio o bônus (fim de semana ou nome do feriado). Não despeje o `calendar` inteiro, a menos que peçam o dia a dia. Guarde `window`, `rest_period` e os feriados do `calendar` da opção escolhida: a habilidade imagem de férias usa esses dados para gerar o PNG.
 
 ## Erros
 

@@ -1,8 +1,8 @@
 {
   "id": "planejador-ferias",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Planejador de Férias",
-  "description": "Monta o seu plano de férias no Brasil: escolhe as janelas que emendam fins de semana e feriados para render mais folga, inclusive com as férias divididas em até três períodos, usando o Plan Holiday da FPF.",
+  "description": "Monta o seu plano de férias no Brasil: escolhe as janelas que emendam fins de semana e feriados para render mais folga, inclusive com as férias divididas em até três períodos, usando o Plan Holiday da FPF. Cada período vem com uma imagem do calendário que marca os dias de folga extra.",
   "category": "planejamento",
   "author": "Bithub",
   "avatarSeed": "bit:0:1:7",
@@ -16,6 +16,7 @@
     "fpf"
   ],
   "skills": [
-    "ferias"
+    "ferias",
+    "imagem-de-ferias"
   ]
 }
