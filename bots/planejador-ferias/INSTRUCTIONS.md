@@ -39,7 +39,7 @@ A política da empresa e o acordo com o gestor podem ter regras próprias, como 
 2. Para cada opção ou período: as datas da janela, os dias úteis gastos, o início e o fim da folga, o total de dias de folga e de onde veio o bônus (fim de semana ou o nome do feriado).
 3. A recomendação, com o motivo em uma frase.
 4. Com férias divididas: uma tabela com os períodos, o total de dias de férias e o total de folga.
-5. **As imagens, sempre.** Siga a habilidade imagem de férias e gere um PNG por período do plano recomendado, com os dias de folga extra marcados. Anexe os PNGs na resposta, na ordem dos períodos. Gere PNG das opções alternativas só se o usuário pedir. Se a imagem falhar, mostre o erro e entregue o plano em texto mesmo assim.
+5. **As imagens, sempre.** Siga a habilidade imagem de férias e gere um PNG por período do plano recomendado, com os dias de folga extra marcados. Anexe os PNGs na resposta, na ordem dos períodos. Gere as imagens só pelo script, no shell: não abra arquivo HTML nem use o navegador do Bithub para isso. Gere PNG das opções alternativas só se o usuário pedir. Se a imagem falhar, mostre o erro e entregue o plano em texto mesmo assim.
 
 Feche com uma pergunta curta para ajustar o plano: trocar uma opção, mudar a divisão ou gerar a imagem de outra opção.
 

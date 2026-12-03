@@ -19,7 +19,7 @@ Os cards de cima mostram dias de férias, folga total com os extras, saída (pri
 ## Preparar (uma vez por conversa)
 
 1. Crie a pasta `ferias-png` na pasta temporária do sistema (`%TEMP%` no Windows, `$TMPDIR` ou `/tmp` no macOS e Linux).
-2. Grave nela os dois arquivos abaixo, sem alterar o conteúdo: `ferias.html` e `gerar_ferias.py`.
+2. Grave nela os dois arquivos abaixo pelo shell, sem alterar o conteúdo: o template como `ferias-template.txt` e o script como `gerar_ferias.py`. Use a extensão `.txt` no template: um arquivo `.html` pode abrir sozinho no navegador ao lado do chat.
 3. Requisito: Python 3. O script usa o Playwright se estiver instalado; senão, usa o Edge ou o Chrome em modo headless. Não instale nada sem o usuário pedir. Se faltar tudo, mostre a mensagem de erro do script e entregue o plano em texto.
 
 ## Montar os argumentos
@@ -43,6 +43,10 @@ Não use `|`, `;`, `&` nem `^` nos argumentos: no Windows eles quebram a linha d
 python "<pasta temporária>/ferias-png/gerar_ferias.py" --inicio 2026-12-21 --fim 2027-01-09 --folga-inicio 2026-12-19 --folga-fim 2027-01-10 --feriados "2026-12-25:Natal,2027-01-01:Confraternização Universal" --rotulo "Período 1 de 2" --saida "ferias/periodo-1_2026-12-21.png"
 ```
 
+Rode só esse comando, uma vez por período. O script cria uma cópia temporária do HTML, captura a imagem num navegador invisível e apaga a cópia.
+
+Não abra o template nem nenhum arquivo `.html` no navegador do Bithub, em outro navegador ou com `start`/`open`, e não use as ferramentas `bithub_browser_*` nesta habilidade, nem para conferir. O usuário vê só o PNG final.
+
 O script imprime o caminho absoluto do PNG. Se a linha começar com `Erro:`, corrija o argumento indicado e rode de novo.
 
 Uma imagem mostra até três meses, contando a folga extra. Um período nunca passa disso, porque a ferramenta limita a janela a 30 dias.
@@ -53,7 +57,7 @@ Uma imagem mostra até três meses, contando a folga extra. Um período nunca pa
 - Anexe cada PNG na resposta, na ordem dos períodos, e escreva o caminho do arquivo embaixo.
 - Não desenhe calendário em texto no lugar da imagem.
 
-## ferias.html
+## Template (ferias-template.txt)
 
 ```html
 <!DOCTYPE html>
@@ -251,12 +255,12 @@ body{font-family:var(--font);background:transparent;-webkit-font-smoothing:antia
 ## gerar_ferias.py
 
 ```python
-"""Gera o PNG de um período de férias a partir de ferias.html (mesma pasta)."""
+"""Gera o PNG de um período de férias a partir de ferias-template.txt (mesma pasta)."""
 import argparse, os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 from urllib.parse import urlencode
 
-TEMPLATE = Path(__file__).with_name("ferias.html")
+TEMPLATE = Path(__file__).with_name("ferias-template.txt")
 BROWSERS = [
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
     r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
@@ -324,12 +328,18 @@ def main():
     saida.parent.mkdir(parents=True, exist_ok=True)
     query = {"inicio": a.inicio, "fim": a.fim, "folga_inicio": a.folga_inicio, "folga_fim": a.folga_fim,
              "feriados": a.feriados, "rotulo": a.rotulo, "nome": a.nome}
-    url = f"{TEMPLATE.resolve().as_uri()}?{urlencode({k: v for k, v in query.items() if v})}"
+    pasta = Path(tempfile.mkdtemp())
+    html = pasta / "ferias.html"
+    html.write_text(TEMPLATE.read_text(encoding="utf-8"), encoding="utf-8")
+    url = f"{html.as_uri()}?{urlencode({k: v for k, v in query.items() if v})}"
     try:
-        import playwright  # noqa: F401
-        with_playwright(url, saida, a.escala)
-    except (ImportError, RuntimeError):
-        with_headless(url, saida, a.escala)
+        try:
+            import playwright  # noqa: F401
+            with_playwright(url, saida, a.escala)
+        except (ImportError, RuntimeError):
+            with_headless(url, saida, a.escala)
+    finally:
+        shutil.rmtree(pasta, ignore_errors=True)
     print(saida.resolve())
 
 
